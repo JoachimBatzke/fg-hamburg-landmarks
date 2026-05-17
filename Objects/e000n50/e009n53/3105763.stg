@@ -1,0 +1,25 @@
+# Hamburg city objects — dev scenery
+# Tile 3105763 (lon 9..10, lat 53..54, FG sub-tile x=3 y=4)
+# Source: LGV Hamburg LoD3.0-HH (dl-de/by-2.0, Freie und Hansestadt Hamburg, LGV)
+
+# DEHHALKAJ0000owm  (michel) -- replaces TerraSync's StMichaelis.xml
+# (suppressed via tools/hamburg/suppress_terrasync_object.py)
+OBJECT_SHARED Models/hamburg/DEHHALKAJ0000owm(michel).ac 9.9785907 53.5483851 23.03 0.00
+
+# DEHHALKAJ0000pBE  (rathaus)
+OBJECT_SHARED Models/hamburg/DEHHALKAJ0000pBE(rathaus).ac 9.9922887 53.5504344 7.41 0.00
+
+# DEHHALKAJ0000pTk  (elphi)
+OBJECT_SHARED Models/hamburg/DEHHALKAJ0000pTk(elphi).ac 9.9842475 53.5412972 6.51 0.00
+
+# DEHHALKAP0001CRy  (volksparkstadion)
+OBJECT_SHARED Models/hamburg/DEHHALKAP0001CRy(volksparkstadion).ac 9.8986113 53.5871442 25.35 0.00
+
+# DEHHALKA10007wzP  (tanzende_tuerme)
+OBJECT_SHARED Models/hamburg/DEHHALKA10007wzP(tanzende_tuerme).ac 9.9681885 53.5495791 24.89 0.00
+
+# _20231106230107_11  (fernsehturm)
+OBJECT_SHARED Models/hamburg/_20231106230107_11(fernsehturm).ac 9.9758182 53.5631275 25.00 0.00
+
+# DEHHALKAJ0000y9u  (radisson_dammtor)
+OBJECT_SHARED Models/hamburg/DEHHALKAJ0000y9u(radisson_dammtor).ac 9.9871950 53.5616041 16.08 0.00

@@ -1,0 +1,44 @@
+LICENSE
+=======
+
+This package contains 3D building models, JPEG textures and FlightGear
+`.stg` placement files that are derivative works of the LoD3.0-HH
+dataset published by the Freie und Hansestadt Hamburg, Landesbetrieb
+Geoinformation und Vermessung (LGV).
+
+These files are distributed under:
+
+    Datenlizenz Deutschland – Namensnennung – Version 2.0
+    (dl-de/by-2.0)
+
+Full license text:  https://www.govdata.de/dl-de/by-2-0
+
+Mandatory source citation (must be reproduced by anyone redistributing
+or using these files):
+
+    © Freie und Hansestadt Hamburg,
+      Landesbetrieb Geoinformation und Vermessung (LGV),
+      Datenlizenz Deutschland – Namensnennung – Version 2.0,
+      https://www.govdata.de/dl-de/by-2-0
+
+A description of the modifications applied to the source data is given
+in ATTRIBUTION.md ("Modifications applied to the source data").
+
+
+License summary (informal — the full text linked above is authoritative)
+-----------------------------------------------------------------------
+
+You may:
+
+- copy, distribute, publish the data
+- adapt, change, combine the data with other data
+- use the data commercially and non-commercially
+
+You must:
+
+- ensure the source citation above is preserved with the data
+- if you change the data, mark this clearly
+
+
+Compiled by:  Joachim Batzke <github@joachimbatzke.com>
+Year:         2024-2026

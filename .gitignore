@@ -1,0 +1,13 @@
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Backup files
+*.bak
+*.orig
+*.stg.bak
